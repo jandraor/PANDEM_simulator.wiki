@@ -1,7 +1,7 @@
 Welcome to the PANDEM simulator wiki!
 
 
-*** Last working commit:**
+** Last working commit:**
 
 Nov 9, 2022: b166b371908ec69d2b8ab87f38f24c73c16af1a7
 
