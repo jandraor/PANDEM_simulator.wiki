@@ -1,7 +1,7 @@
 Welcome to the PANDEM simulator wiki!
 
 
-- **Last working commit:** Nov 9, 2022: b166b371908ec69d2b8ab87f38f24c73c16af1a7
+- **Last working commit:** Dec 5, 2022: 0f244d07f7d3486da1f15fa3e47deb251ac94fad
 
 - Arrayed variables should be added one by one to the exports table. They should not be added them using the * operator.
 
